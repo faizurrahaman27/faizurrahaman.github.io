@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Research Archive | Faizur Rahaman</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="container research-page">
+      <p><a href="index.html">← Back to portfolio</a></p>
+      <h1>Research archive</h1>
+      <p>Research notes from October 19 through December 31, 2026. Weeks 1–10 are populated. Week 11 awaits year-end review. Each week groups articles by publication day.</p>
+      <p>Week 1 comes from the shared roundup. Later weeks summarize linked research and technical articles from their publishers. Reported results should be checked against the original sources.</p>
+      <nav aria-label="Research weeks"><p><a href="#week-1">Week 1</a> · <a href="#week-2">Week 2</a> · <a href="#week-3">Week 3</a> · <a href="#week-4">Week 4</a> · <a href="#week-5">Week 5</a> · <a href="#week-6">Week 6</a> · <a href="#week-7">Week 7</a> · <a href="#week-8">Week 8</a> · <a href="#week-9">Week 9</a> · <a href="#week-10">Week 10</a> · <a href="#week-11">Week 11</a></p></nav>
+      <hr>
+      <section id="week-1">
+        <h2>Week 1 · October 19–25, 2026</h2>
+        <p>Imported from the <a href="https://chatgpt.com/share/6b32a5c6-6f00-83ec-9835-8252a57c36ac">shared research roundup</a>. The notes below summarize that edition. Its dates, results, and links have not been independently verified.</p>
+        <p>Focus on useful research and practical applications for AI/ML engineering. The October 23 roundup prioritized agent post-training, Kumo Relational, and coding evaluation.</p>
+                <section class="research-day" id="day-2026-10-22">
+          <h3>Thursday, October 22, 2026</h3>
+          <ul class="reading-list">
+          <li>
+            <h4><a href="https://huggingface.co/blog/allenai/olmoearth-v1-3">OlmoEarth v1.3</a></h4>
+            <p>October 22, 2026 · Scientific research and open source · High priority</p>
+            <p><strong>Summary</strong> The edition describes reusable satellite-image embeddings for land and environmental analysis, with reported results on 20 of 27 evaluations. See the <a href="https://github.com/allenai/olmoearth_pretrain">implementation</a>.</p>
+            <p><strong>Why read it</strong> It shows how foundation models can be applied to geospatial problems.</p>
+            <p><strong>Try</strong> Use a small embedding sample to train a land-use classifier with scikit-learn.</p>
+            <p><strong>Limits</strong> Results can vary by region and data quality.</p>
+          </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-10-21">
+          <h3>Wednesday, October 21, 2026</h3>
+          <ul class="reading-list">
+          <li>
+            <h4><a href="https://huggingface.co/blog/nvidia/kumo-relational">NVIDIA Kumo Relational on connected data</a></h4>
+            <p>October 21, 2026 · Research and open-source project · Very high priority</p>
+            <p><strong>Summary</strong> The roundup describes a pretrained model for prediction across related database tables. It reports results on 41 tasks across 15 databases.</p>
+            <p><strong>Why read it</strong> It explores predictive modeling for enterprise data with fewer manually engineered features.</p>
+            <p><strong>Try</strong> Use the <a href="https://github.com/NVIDIA/structured-data-models-client/blob/main/examples/local/relational.ipynb">Python quickstart</a> to plan a churn comparison against XGBoost.</p>
+            <p><strong>Limits</strong> Results depend on the relationships and dataset. GPU resources and separate model-weight licensing may apply.</p>
+          </li>
+          <li>
+            <h4><a href="https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization">VocabX and small-model vocabulary specialization</a></h4>
+            <p>October 21, 2026 · Technical preview · High priority</p>
+            <p><strong>Summary</strong> The article reportedly measured a 77% inference-cost reduction in a Portuguese essay-grading application after vocabulary specialization.</p>
+            <p><strong>Why read it</strong> Tokenization affects latency and inference costs.</p>
+            <p><strong>Try</strong> Compare token counts for ordinary text, JSON, and domain-specific documents with a Python tokenizer.</p>
+            <p><strong>Limits</strong> The reported result came from one application. The roundup noted that the full paper was pending.</p>
+          </li>
+          <li>
+            <h4><a href="https://huggingface.co/blog/ibm-granite/granite-speech-5">Granite Speech 5.0</a></h4>
+            <p>October 21, 2026 · Open-weight model release · High priority</p>
+            <p><strong>Summary</strong> The roundup describes speech models for transcription, translation, timestamps, and speaker identification.</p>
+            <p><strong>Why read it</strong> Speech models can support searchable meetings, accessibility, and multilingual applications.</p>
+            <p><strong>Try</strong> Build a searchable transcription demo with timestamps and word error rate evaluation.</p>
+            <p><strong>Limits</strong> Check supported languages and performance on noisy audio. The edition described Apache-2.0 model weights.</p>
+          </li>
+          <li>
+            <h4><a href="https://openai.com/index/scaling-ai-research-for-complex-biological-data/">AI agents for biological data analysis</a></h4>
+            <p>October 21, 2026 · Scientific research and open source · Medium-high priority</p>
+            <p><strong>Summary</strong> The shared overview describes agents analyzing experimental datasets and proposing hypotheses. It links to <a href="https://github.com/jinlabneurogenomics/distributed_agent">research code</a>.</p>
+            <p><strong>Why read it</strong> It illustrates coordination of multiple analysis tasks in scientific research.</p>
+            <p><strong>Try</strong> Build a literature assistant that retrieves papers and produces summaries with verifiable citations.</p>
+            <p><strong>Limits</strong> Reported findings are hypotheses, and large runs may need paid compute. The edition described the manuscript as a preprint.</p>
+          </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-10-20">
+          <h3>Tuesday, October 20, 2026</h3>
+          <ul class="reading-list">
+          <li>
+            <h4><a href="https://huggingface.co/blog/huggingface/train-agents">A curriculum for post-training agents</a></h4>
+            <p>October 20, 2026 · Practical tutorial · Very high priority</p>
+            <p><strong>Summary</strong> The curriculum covers supervised fine-tuning, distillation, reinforcement learning, and interactive environments for language-model agents. It introduces SFTTrainer, GRPOTrainer, and AsyncGRPOTrainer.</p>
+            <p><strong>Why read it</strong> It connects tool use and multi-step agent behavior with the training process.</p>
+            <p><strong>Try</strong> Study how agent trajectories become training examples, then explore the GRPO coding-agent exercise.</p>
+            <p><strong>Limits</strong> Advanced reinforcement learning exercises may require substantial GPU resources. The tutorial was described as free.</p>
+          </li>
+          <li>
+            <h4><a href="https://huggingface.co/blog/hf-torchtpu">TorchTPU</a></h4>
+            <p>October 20, 2026 · Open-source engineering · High priority</p>
+            <p><strong>Summary</strong> The shared article describes native TPU support for PyTorch and links to <a href="https://github.com/pytorch/torch-tpu">the implementation</a>.</p>
+            <p><strong>Why read it</strong> It connects tensor operations with accelerator performance.</p>
+            <p><strong>Try</strong> Compare throughput, memory, and compilation overhead across available hardware.</p>
+            <p><strong>Limits</strong> Practical TPU tests need hardware access, and cloud usage may cost money. The roundup noted compatibility issues.</p>
+          </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-10-19">
+          <h3>Monday, October 19, 2026</h3>
+          <ul class="reading-list">
+          <li>
+            <h4><a href="https://openai.com/index/low-resource-programming-languages/">Advancing coding in low-resource programming languages</a></h4>
+            <p>October 19, 2026 · Research and benchmark · Very high priority</p>
+            <p><strong>Summary</strong> The shared edition describes coding and migration evaluations, including <a href="https://github.com/openai/MultiLangBench">MultiLangBench</a> across 20 languages.</p>
+            <p><strong>Why read it</strong> It highlights testing and maintenance of existing software.</p>
+            <p><strong>Try</strong> Design tests for a coding assistant that repairs Python functions while preserving behavior.</p>
+            <p><strong>Limits</strong> Controlled benchmarks do not guarantee production reliability. API use may cost money. The roundup described the benchmark as Apache-2.0 licensed.</p>
+          </li>
+          </ul>
+        </section>
+        <h3>Recommended portfolio mini-project</h3>
+        <p><strong>Python AI evaluation system</strong> — Build an evaluation tool for a set of programming questions. Compare model outputs against predefined tests in an isolated execution environment. Record accuracy, runtime, and estimated API cost in CSV and generate a comparison report.</p>
+        <h3>Other project ideas</h3>
+        <ul>
+          <li>Agent post-training study with a small supervised example.</li>
+          <li>Customer-churn prediction using connected tables and a baseline model.</li>
+          <li>Python code-repair evaluation with behavior-preserving tests.</li>
+          <li>Tokenization and inference-cost comparison.</li>
+          <li>Searchable speech transcription with timestamps.</li>
+          <li>Hardware throughput and memory comparison.</li>
+          <li>Satellite land-use classification from embeddings.</li>
+          <li>Research literature assistant with source citations.</li>
+        </ul>
+        <p>These are proposed projects. Add repository links and results when you complete them.</p>
+        <h3>Career skills to develop</h3>
+        <p>Prioritize AI evaluation and testing, applied ML with SQL and Python, and deployment skills such as tokenization, batching, latency, and memory measurement.</p>
+        <p><strong>Main takeaway</strong> Explore reliable evaluation, efficient inference, and integration with real-world data.</p>
+      </section>
+      <hr>
+      <section id="week-2">
+        <h2>Week 2 · October 26–November 01, 2026</h2>
+        <section class="research-day" id="day-2026-10-29">
+          <h3>Thursday, October 29, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/announcing-project-protostar">Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready</a></h4>
+              <p>Published October 29, 2026 · Research article</p>
+              <p><strong>Summary</strong> ProtoStar aims to make publicly funded research outputs easier to discover and reuse.</p>
+              <p><strong>Try</strong> Explore how a research dataset can be documented with a model or data card.</p>
+              <p><strong>Limits</strong> The initiative is an announcement. Availability depends on participating projects.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1">Granite Switch 4.1.1 — Update models like you update software</a></h4>
+              <p>Published October 29, 2026 · Research article</p>
+              <p><strong>Summary</strong> Granite Switch describes a modular approach to adding specialized model capabilities through adapters.</p>
+              <p><strong>Try</strong> Study the release notes and compare adapter versioning with ordinary software updates.</p>
+              <p><strong>Limits</strong> Compatibility claims are release-specific and need testing in your environment.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/anydecisionmodel">Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</a></h4>
+              <p>Published October 29, 2026 · Research article</p>
+              <p><strong>Summary</strong> The article introduces separate open models for speech recognition and decision tasks on Apple platforms.</p>
+              <p><strong>Try</strong> Sketch a small workflow that transcribes a request and classifies its destination.</p>
+              <p><strong>Limits</strong> Device support and task accuracy should be checked on the target hardware.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/mistral-large4">Welcome Le Chonk: Mistral Large 4 on Hugging Face</a></h4>
+              <p>Published October 29, 2026 · Research article</p>
+              <p><strong>Summary</strong> Mistral Large 4 is described as a multilingual mixture-of-experts model accepting text and images.</p>
+              <p><strong>Try</strong> Review its model card and compare multimodal input handling with a smaller baseline.</p>
+              <p><strong>Limits</strong> The model is large. Active parameter count alone does not determine memory needs.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-10-27">
+          <h3>Tuesday, October 27, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/LiquidAI/lfm3">Build specialized multimodal models with LFM3</a></h4>
+              <p>Published October 27, 2026 · Research article</p>
+              <p><strong>Summary</strong> LFM3 presents a family of compact models for text, vision, audio and decision tasks.</p>
+              <p><strong>Try</strong> Compare a small text model with a vision variant on a narrow task.</p>
+              <p><strong>Limits</strong> Hardware needs and quality depend on the selected model and precision.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-3">
+        <h2>Week 3 · November 02–November 08, 2026</h2>
+        <section class="research-day" id="day-2026-11-06">
+          <h3>Friday, November 06, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/open-asr-leaderboard-liva">Egyptian and Nigerian English join the Open ASR Leaderboard</a></h4>
+              <p>Published November 06, 2026 · Research article</p>
+              <p><strong>Summary</strong> The Open ASR Leaderboard adds evaluation coverage for Egyptian and Nigerian English speech.</p>
+              <p><strong>Try</strong> Compare transcription errors across accent and recording conditions.</p>
+              <p><strong>Limits</strong> Held-out data improve evaluation but do not represent every speaker.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-05">
+          <h3>Thursday, November 05, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/phonon-tts">A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.</a></h4>
+              <p>Published November 05, 2026 · Research article</p>
+              <p><strong>Summary</strong> Phonon TTS is presented as a small text-to-speech model intended to run on a device.</p>
+              <p><strong>Try</strong> Compare latency and speech quality for a short set of sentences.</p>
+              <p><strong>Limits</strong> Language coverage and device performance vary.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-04">
+          <h3>Wednesday, November 04, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/Dharma-AI/dharma-field-extractor">Dharma Field Extractor: Any Document In, Structured Fields in JSON Out</a></h4>
+              <p>Published November 04, 2026 · Research article</p>
+              <p><strong>Summary</strong> Dharma Field Extractor describes a compact model for converting requested document fields into JSON.</p>
+              <p><strong>Try</strong> Test field extraction on synthetic invoices with known answers.</p>
+              <p><strong>Limits</strong> Reported comparisons are author results. Check accuracy on your own document types.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-03">
+          <h3>Tuesday, November 03, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/ibm-research/palette-deck-building">Palette: teaching a small model to build decks in your design language</a></h4>
+              <p>Published November 03, 2026 · Research article</p>
+              <p><strong>Summary</strong> Palette explores fine-tuning a smaller model to produce slide decks aligned with a design language.</p>
+              <p><strong>Try</strong> Compare outputs against a consistent slide template using a small example set.</p>
+              <p><strong>Limits</strong> Visual quality depends on the templates and evaluation criteria.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/transformers-mic">Transformers Model Integration Contracts</a></h4>
+              <p>Published November 03, 2026 · Research article</p>
+              <p><strong>Summary</strong> The Transformers team discusses integration contracts after an attention change exposed a causal-masking issue.</p>
+              <p><strong>Try</strong> Add a test that checks whether a decoder can access future tokens.</p>
+              <p><strong>Limits</strong> Passing one model integration test does not cover every architecture.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-4">
+        <h2>Week 4 · November 09–November 15, 2026</h2>
+        <section class="research-day" id="day-2026-11-12">
+          <h3>Thursday, November 12, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite">LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B</a></h4>
+              <p>Published November 12, 2026 · Research article</p>
+              <p><strong>Summary</strong> LLMON introduces a markup format for representing different kinds of context in Granite models.</p>
+              <p><strong>Try</strong> Try formatting a short tool interaction and inspect how the model handles the structure.</p>
+              <p><strong>Limits</strong> Benefits depend on model support and the surrounding application.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/3d-lora-finetuning">The Definitive Fine-Tuning Guide for 3D Generation Models</a></h4>
+              <p>Published November 12, 2026 · Research article</p>
+              <p><strong>Summary</strong> The guide provides scripts and containers for adapting TRELLIS.2 to a collection of 3D assets.</p>
+              <p><strong>Try</strong> Review the dataset format and plan a small fine-tuning experiment.</p>
+              <p><strong>Limits</strong> Training cost and asset licensing need consideration.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-11">
+          <h3>Wednesday, November 11, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/qvac/botpsy">BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model</a></h4>
+              <p>Published November 11, 2026 · Research article</p>
+              <p><strong>Summary</strong> BotPsy describes an on-device assistant using a sub-billion-parameter agentic language model.</p>
+              <p><strong>Try</strong> Evaluate a limited local assistant on a fixed set of routine tasks.</p>
+              <p><strong>Limits</strong> Small models can struggle on complex tasks. Verify permissions and privacy settings.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/token-pooling">Token Pooling-Aware Training for Multi-Vector Embedding Models</a></h4>
+              <p>Published November 11, 2026 · Research article</p>
+              <p><strong>Summary</strong> The article examines training multi-vector retrieval models to work with pooled token representations.</p>
+              <p><strong>Try</strong> Measure retrieval quality and index size at different pooling settings.</p>
+              <p><strong>Limits</strong> Compression can remove useful detail, so evaluate on held-out queries.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-09">
+          <h3>Monday, November 09, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts">Your Experts Have Partners. There&#x27;s HOPE for Keeping Them Together</a></h4>
+              <p>Published November 09, 2026 · Research article</p>
+              <p><strong>Summary</strong> HOPE studies pruning mixture-of-experts models while accounting for experts that work together.</p>
+              <p><strong>Try</strong> Read the evaluation and compare memory savings against quality on a small benchmark.</p>
+              <p><strong>Limits</strong> Pruning results depend on the model and task distribution.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-5">
+        <h2>Week 5 · November 16–November 22, 2026</h2>
+        <section class="research-day" id="day-2026-11-20">
+          <h3>Friday, November 20, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/harness-adapters-at-scale">Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost</a></h4>
+              <p>Published November 20, 2026 · Research article</p>
+              <p><strong>Summary</strong> Harness adapters use reinforcement learning to adapt models to particular agent tools and tasks.</p>
+              <p><strong>Try</strong> Compare a base model and an adapter on the same held-out task set.</p>
+              <p><strong>Limits</strong> Gains may be specific to the harness and training distribution.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-18">
+          <h3>Wednesday, November 18, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/moe-expert-streaming">180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers</a></h4>
+              <p>Published November 18, 2026 · Research article</p>
+              <p><strong>Summary</strong> The article explores streaming mixture-of-experts weights from SSD to reduce the memory needed for inference.</p>
+              <p><strong>Try</strong> Compare throughput and memory use with an in-memory baseline.</p>
+              <p><strong>Limits</strong> Storage bandwidth and model layout can dominate performance.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin">DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency</a></h4>
+              <p>Published November 18, 2026 · Research article</p>
+              <p><strong>Summary</strong> DaisyRose-27B reports reinforcement-learning post-training for long agent tasks.</p>
+              <p><strong>Try</strong> Study how the authors choose tasks and evaluate held-out performance.</p>
+              <p><strong>Limits</strong> The reported training used substantial GPU resources. Results may not transfer to other tasks.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/rumble-2-flash">Rumble-2-Flash: an open 0.5B speech model for 40+ languages</a></h4>
+              <p>Published November 18, 2026 · Research article</p>
+              <p><strong>Summary</strong> Rumble-2-Flash introduces a compact open speech-recognition model covering many languages.</p>
+              <p><strong>Try</strong> Evaluate word error rate on a small multilingual test set.</p>
+              <p><strong>Limits</strong> Reported language coverage does not guarantee equal accuracy across accents.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time">Why your fine-tuning job takes longer than the FLOPs say</a></h4>
+              <p>Published November 18, 2026 · Research article</p>
+              <p><strong>Summary</strong> The authors examine why end-to-end fine-tuning time can differ from estimates based on FLOPs.</p>
+              <p><strong>Try</strong> Track data loading, setup, and training time separately in a small experiment.</p>
+              <p><strong>Limits</strong> Cluster-specific overheads can make estimates difficult to transfer.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-6">
+        <h2>Week 6 · November 23–November 29, 2026</h2>
+        <section class="research-day" id="day-2026-11-28">
+          <h3>Saturday, November 28, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/agent-evals-on-the-hub">Evaluating agents entirely on the Hub</a></h4>
+              <p>Published November 28, 2026 · Research article</p>
+              <p><strong>Summary</strong> The article describes running agent evaluations and collecting traces on the Hugging Face Hub.</p>
+              <p><strong>Try</strong> Inspect a small evaluation run and review failures alongside aggregate scores.</p>
+              <p><strong>Limits</strong> Long-running evaluations can use substantial compute.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-27">
+          <h3>Friday, November 27, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/video-trainium3">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a></h4>
+              <p>Published November 27, 2026 · Research article</p>
+              <p><strong>Summary</strong> The author describes experimenting with video generation on an AWS Trainium3 system.</p>
+              <p><strong>Try</strong> Compare the deployment steps and runtime requirements with another accelerator.</p>
+              <p><strong>Limits</strong> The hardware is specialized and cloud access may cost money.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-26">
+          <h3>Thursday, November 26, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench">Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</a></h4>
+              <p>Published November 26, 2026 · Research article</p>
+              <p><strong>Summary</strong> The llama.cpp AMD dashboard tracks prompt processing and generation across builds and hardware.</p>
+              <p><strong>Try</strong> Compare results for a fixed model and quantization setting.</p>
+              <p><strong>Limits</strong> Hardware, drivers and build settings affect comparisons.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/training-swarms">Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</a></h4>
+              <p>Published November 26, 2026 · Research article</p>
+              <p><strong>Summary</strong> The series introduces a plan for building and evaluating small collaborating agents.</p>
+              <p><strong>Try</strong> Start with a simple coordination task and compare against one agent.</p>
+              <p><strong>Limits</strong> Additional agents add complexity and may not improve results.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-23">
+          <h3>Monday, November 23, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/agentic-evals">How to build and maintain an agentic evaluation</a></h4>
+              <p>Published November 23, 2026 · Research article</p>
+              <p><strong>Summary</strong> The guide describes how to define tasks, scoring and maintenance for agent evaluations.</p>
+              <p><strong>Try</strong> Build a small test set with clear success criteria and inspect failures.</p>
+              <p><strong>Limits</strong> An evaluation is only as representative as its tasks and scoring.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-7">
+        <h2>Week 7 · November 30–December 06, 2026</h2>
+        <section class="research-day" id="day-2026-12-04">
+          <h3>Friday, December 04, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/qwen4">Welcome Qwen 4: Cutting-edge intelligence on-device</a></h4>
+              <p>Published December 04, 2026 · Research article</p>
+              <p><strong>Summary</strong> Qwen 4 is presented as a multimodal mixture-of-experts model designed for efficient inference.</p>
+              <p><strong>Try</strong> Review the model card and compare resource use at different input lengths.</p>
+              <p><strong>Limits</strong> Memory requirements depend on precision and serving configuration.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-02">
+          <h3>Wednesday, December 02, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">EVA-Bench Goes Multilingual: What English Scores Don&#x27;t Tell You</a></h4>
+              <p>Published December 02, 2026 · Research article</p>
+              <p><strong>Summary</strong> EVA-Bench adds multilingual voice-agent evaluation, highlighting issues that English-only tests can miss.</p>
+              <p><strong>Try</strong> Compare task success across languages using the same scenarios.</p>
+              <p><strong>Limits</strong> Results depend on language coverage and the realism of the scenarios.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/voice-code-bench">Voice Code Bench joins the Open ASR Leaderboard</a></h4>
+              <p>Published December 02, 2026 · Research article</p>
+              <p><strong>Summary</strong> Voice Code Bench focuses on exact recognition of important entities such as codes and identifiers.</p>
+              <p><strong>Try</strong> Measure exact-match accuracy for synthetic identifiers alongside word error rate.</p>
+              <p><strong>Limits</strong> A single aggregate score can hide errors in critical fields.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-11-30">
+          <h3>Monday, November 30, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland">Edge AI in wonderland</a></h4>
+              <p>Published November 30, 2026 · Research article</p>
+              <p><strong>Summary</strong> Arm discusses running AI models near the device, including when connectivity is limited.</p>
+              <p><strong>Try</strong> Estimate memory and latency budgets for a small edge model.</p>
+              <p><strong>Limits</strong> Device power, memory and thermal limits constrain deployment.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a></h4>
+              <p>Published November 30, 2026 · Research article</p>
+              <p><strong>Summary</strong> Granite Docling V2 describes compact vision-language models for converting document pages into structured output.</p>
+              <p><strong>Try</strong> Compare extraction of tables and reading order on sample pages.</p>
+              <p><strong>Limits</strong> Complex layouts can still produce errors. Review output against the original.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">State of Open Source on Hugging Face: Fall 2026</a></h4>
+              <p>Published November 30, 2026 · Research article</p>
+              <p><strong>Summary</strong> Hugging Face reviews changes in the open AI ecosystem, including datasets, models and research activity.</p>
+              <p><strong>Try</strong> Use the report to identify a dataset or model relevant to a portfolio project.</p>
+              <p><strong>Limits</strong> Hub activity is a view of one platform and does not cover all research.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-8">
+        <h2>Week 8 · December 07–December 13, 2026</h2>
+        <section class="research-day" id="day-2026-12-11">
+          <h3>Friday, December 11, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/hf-s3ream">Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></h4>
+              <p>Published December 11, 2026 · Research article</p>
+              <p><strong>Summary</strong> hf-s3ream is described as a tool for transferring data from S3 to Hugging Face storage buckets.</p>
+              <p><strong>Try</strong> Review a small test transfer and estimate cloud costs before scaling.</p>
+              <p><strong>Limits</strong> Cloud permissions, transfer charges and job billing require review.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/training-swarms-part-2">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</a></h4>
+              <p>Published December 11, 2026 · Research article</p>
+              <p><strong>Summary</strong> The second multi-agent article explores when communication between small agents helps a shared task.</p>
+              <p><strong>Try</strong> Compare independent agents with a communicating group on a simple task.</p>
+              <p><strong>Limits</strong> The examples are small. Coordination can add cost without improving accuracy.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-10">
+          <h3>Thursday, December 10, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/phonon-15-languages">Phonon TTS now speaks 15 languages</a></h4>
+              <p>Published December 10, 2026 · Research article</p>
+              <p><strong>Summary</strong> Phonon TTS adds language coverage to its on-device speech models.</p>
+              <p><strong>Try</strong> Compare pronunciation and latency across a small multilingual sample.</p>
+              <p><strong>Limits</strong> Language support should be checked against the actual voices and devices needed.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/qvac/transcribepsy2">QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</a></h4>
+              <p>Published December 10, 2026 · Research article</p>
+              <p><strong>Summary</strong> TranscribePsy2 introduces two speech-recognition model sizes for different deployment budgets.</p>
+              <p><strong>Try</strong> Compare word error rate and memory use on the same test clips.</p>
+              <p><strong>Limits</strong> The authors’ benchmark results may not reflect your audio conditions.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-09">
+          <h3>Wednesday, December 09, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/recall-eval">Can Your Agent&#x27;s Memory Find the Answer? Introducing recall-eval</a></h4>
+              <p>Published December 09, 2026 · Research article</p>
+              <p><strong>Summary</strong> Recall-eval tests whether coding-agent memory can retrieve information from tool-heavy sessions.</p>
+              <p><strong>Try</strong> Create a small set of retrieval questions over synthetic session logs.</p>
+              <p><strong>Limits</strong> Benchmark performance may differ from long real-world sessions.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx">What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</a></h4>
+              <p>Published December 09, 2026 · Research article</p>
+              <p><strong>Summary</strong> Dharma-AI describes a short hackathon using small models on a Lenovo ThinkStation PGX.</p>
+              <p><strong>Try</strong> Map the reported training, quantization and serving steps into an experiment plan.</p>
+              <p><strong>Limits</strong> The account reflects one team and one hardware setup.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-07">
+          <h3>Monday, December 07, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/harness-adapters-for-all">Harness Adapters for All, Now!</a></h4>
+              <p>Published December 07, 2026 · Research article</p>
+              <p><strong>Summary</strong> The article shares lessons from training harness adapters for several agent tools.</p>
+              <p><strong>Try</strong> Compare performance before and after adaptation on held-out tasks.</p>
+              <p><strong>Limits</strong> Results may not transfer across tools or task types.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-9">
+        <h2>Week 9 · December 14–December 20, 2026</h2>
+        <section class="research-day" id="day-2026-12-18">
+          <h3>Friday, December 18, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/qwen4-harness-adapters">The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</a></h4>
+              <p>Published December 18, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> The authors describe a Qwen4 adapter for coding-agent workflows at different reasoning settings.</p>
+              <p><strong>Try</strong> Compare task success and output-token use on a fixed coding evaluation.</p>
+              <p><strong>Limits</strong> Results are reported for particular models and harnesses.</p>
+            </li>
+            <li>
+              <h4><a href="https://openai.com/index/human-oversight-of-ai-research/">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></h4>
+              <p>Published December 18, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> OpenAI studies how researchers understand decisions made by coding agents during research.</p>
+              <p><strong>Try</strong> Add a review log for consequential decisions in an AI-assisted experiment.</p>
+              <p><strong>Limits</strong> The study uses internal workflows and retrospective questions.</p>
+            </li>
+            <li>
+              <h4><a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Mathematical proof discovery with Gemini</a></h4>
+              <p>Published December 18, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> Google Research describes work with mathematicians on several proof-discovery problems.</p>
+              <p><strong>Try</strong> Study how independently checking a proof differs from generating a plausible argument.</p>
+              <p><strong>Limits</strong> Reported milestones require expert review and careful reading of each proof.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-17">
+          <h3>Thursday, December 17, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/mapping-evaluation-ecosystem">Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</a></h4>
+              <p>Published December 17, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> The report maps organizations involved in external AI evaluation and discusses access and expertise.</p>
+              <p><strong>Try</strong> Identify which evaluation resources are available for a chosen model.</p>
+              <p><strong>Limits</strong> The mapping depends on the organizations and criteria surveyed.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/smolswarm">SmolSwarm: learning to collaborate through self-distillation</a></h4>
+              <p>Published December 17, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> SmolSwarm explores training smaller models to collaborate through self-distillation.</p>
+              <p><strong>Try</strong> Compare a single model and a small team on the same held-out tasks.</p>
+              <p><strong>Limits</strong> Reported gains depend on task selection and total inference budget.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-16">
+          <h3>Wednesday, December 16, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/tokenizers-v1-release">tokenizers v1.0.0: Faster. Correct. Everywhere.</a></h4>
+              <p>Published December 16, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> The Tokenizers v1.0.0 release focuses on tokenizer speed and correctness.</p>
+              <p><strong>Try</strong> Check tokenization consistency on multilingual test strings.</p>
+              <p><strong>Limits</strong> Performance depends on the tokenizer and workload.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-15">
+          <h3>Tuesday, December 15, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h4>
+              <p>Published December 15, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> The authors describe running a robot-arm policy on an 8 GB Jetson after training in simulation.</p>
+              <p><strong>Try</strong> Compare simulation and real-device performance in a controlled evaluation.</p>
+              <p><strong>Limits</strong> Results depend on the specific hardware and task.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/ibm-research/rad-tfm">Building Robust and Domain-Adapted Tabular Foundation Models</a></h4>
+              <p>Published December 15, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> The article examines how to strengthen tabular foundation models on domain-specific data.</p>
+              <p><strong>Try</strong> Compare a tabular baseline with a foundation model on a held-out dataset.</p>
+              <p><strong>Limits</strong> Synthetic data choices can affect generalization.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-10">
+        <h2>Week 10 · December 21–December 27, 2026</h2>
+        <section class="research-day" id="day-2026-12-23">
+          <h3>Wednesday, December 23, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://openai.com/index/animating-worlds/">Animating worlds</a></h4>
+              <p>Published December 23, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> OpenAI previews AI-assisted creation of editable 3D animation scenes.</p>
+              <p><strong>Try</strong> Examine which scene elements remain editable after generation.</p>
+              <p><strong>Limits</strong> The examples are previews and do not establish general production readiness.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="research-day" id="day-2026-12-21">
+          <h3>Monday, December 21, 2026</h3>
+          <ul class="reading-list">
+            <li>
+              <h4><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h4>
+              <p>Published December 21, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> The article describes Microduck simulation workflows in NVIDIA Isaac Sim and deployment on Jetson hardware.</p>
+              <p><strong>Try</strong> Review how a simulation evaluation differs from a physical-device test.</p>
+              <p><strong>Limits</strong> Hardware access and simulation fidelity affect reproducibility.</p>
+            </li>
+            <li>
+              <h4><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</a></h4>
+              <p>Published December 21, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> Liquid AI introduces DFlash2 draft models for speculative decoding with LFM3.</p>
+              <p><strong>Try</strong> Compare latency and output quality with and without the draft model.</p>
+              <p><strong>Limits</strong> Speedups depend on device, model and workload.</p>
+            </li>
+            <li>
+              <h4><a href="https://www.anthropic.com/research/ai-changing-ai-research">How AI is changing AI research</a></h4>
+              <p>Published December 21, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> Anthropic reports how AI assistance and human oversight vary across its internal research work.</p>
+              <p><strong>Try</strong> Track human review time and agent contributions in a small project.</p>
+              <p><strong>Limits</strong> The authors describe approximate internal measurements that may not generalize.</p>
+            </li>
+            <li>
+              <h4><a href="https://openai.com/index/next-generation-game-development/">The next generation of game development</a></h4>
+              <p>Published December 21, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> OpenAI describes two game-development examples using GPT-Ada with creative teams.</p>
+              <p><strong>Try</strong> Compare an AI-assisted prototype with a manually reviewed design brief.</p>
+              <p><strong>Limits</strong> These are selected demonstrations using limited-access models.</p>
+            </li>
+            <li>
+              <h4><a href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a></h4>
+              <p>Published December 21, 2026 · Research or technical article</p>
+              <p><strong>Summary</strong> Voyager is presented as a program for selected organizations to work with emerging AI capabilities.</p>
+              <p><strong>Try</strong> Identify the evaluation criteria needed before adopting a new model in a workflow.</p>
+              <p><strong>Limits</strong> Access is limited and early partner results may not generalize.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+      <hr>
+      <section id="week-11">
+        <h2>Week 11 · December 28–31, 2026</h2>
+        <p>Year-end partial week. No verified entries have been added yet. December 29–31 are still pending at the time of this update.</p>
+        <p>Review publications for December 28–31 after the year ends and add dated notes here.</p>
+      </section>
+    </main>
+  </body>
+</html>
